@@ -39,6 +39,3 @@ Los dos libros de prueba se inicializan directamente en el constructor desde `ma
 - `prestar()`: realiza el préstamo cuando es posible.
 - `mostrarInfo()`: muestra los datos del libro.
 - `main()`: crea dos objetos y prueba los métodos solicitados.
-
-
-En Windows, después de compilar, ejecuta `biblioteca.exe`.
