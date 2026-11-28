@@ -40,13 +40,5 @@ Los dos libros de prueba se inicializan directamente en el constructor desde `ma
 - `mostrarInfo()`: muestra los datos del libro.
 - `main()`: crea dos objetos y prueba los métodos solicitados.
 
-## Cómo compilar y ejecutar
-
-Se necesita un compilador de C++ como `g++`.
-
-```bash
-g++ main.cpp -o biblioteca
-./biblioteca
-```
 
 En Windows, después de compilar, ejecuta `biblioteca.exe`.
