@@ -1,7 +1,5 @@
 # Biblioteca escolar
 
-Programa en C++ que utiliza la programación orientada a objetos para registrar libros de una biblioteca escolar. La clase `Libro` almacena el título, el autor y el estado de disponibilidad de cada ejemplar.
-
 **Estudiante:** Johan Mota  
 **Matrícula:** 2024-3567  
 **Asignatura:** Lógica de Programación  
@@ -52,9 +50,3 @@ g++ main.cpp -o biblioteca
 ```
 
 En Windows, después de compilar, ejecuta `biblioteca.exe`.
-
-## Ejemplo de ejecución
-
-La siguiente captura muestra una ejecución de prueba del programa:
-
-![Captura de ejecución](captura_ejecucion.png)
